@@ -1,0 +1,35 @@
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Real-world test datasets
+adult.data
+adult.test
+adult.csv
+adult_test.csv
+adult.names
+old.adult.names
+
+# Generated reports and datasets
+leakguard_audit_report.*
+corrected_dataset.csv
+safe_train.csv
+safe_test.csv
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db

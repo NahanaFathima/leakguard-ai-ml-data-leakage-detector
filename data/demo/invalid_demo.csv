@@ -1,0 +1,4 @@
+student_id,study_hours,passed
+101,2,0
+102,4
+103,5,1,extra

@@ -1,0 +1,16 @@
+
+{
+  "steps": [
+    {
+      "operation": "fit",
+      "transformer": "StandardScaler",
+      "data": "all"
+    },
+    {
+      "operation": "transform"
+    },
+    {
+      "operation": "split"
+    }
+  ]
+}

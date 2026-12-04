@@ -1,0 +1,16 @@
+
+{
+  "steps": [
+    {
+      "operation": "split"
+    },
+    {
+      "operation": "fit",
+      "transformer": "StandardScaler",
+      "data": "train"
+    },
+    {
+      "operation": "transform"
+    }
+  ]
+}
